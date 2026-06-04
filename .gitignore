@@ -1,0 +1,11 @@
+# Ignore local MovieLens data files
+ml-100k/
+u.data
+u.item
+ml-100k.zip
+
+# Ignore local Python environment
+ml_env/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
